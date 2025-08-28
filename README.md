@@ -11,7 +11,7 @@ I specialize in transforming raw data into actionable insights that drive smarte
 - **Languages & Analysis:** Python (Pandas, NumPy, Scikit-learn), SQL, Excel  
 - **Visualization:** Power BI, Tableau, Matplotlib, Seaborn  
 - **Databases:** PostgreSQL, MongoDB, Cassandra  
-- **Big Data & Cloud:** Apache Airflow, Spark, Kafka, Google Cloud Platform (GCP), Docker  
+- **Big Data & Cloud:** Apache Airflow, Spark, Kafka, Google Cloud Platform (GCP), Docker, Kubernetes  
 - **Version Control & Workflow:** Git, GitHub, Google Workspace, Microsoft Suite  
 
 ---

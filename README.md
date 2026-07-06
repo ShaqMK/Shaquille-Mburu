@@ -1,39 +1,38 @@
-# 👋 Hi, I’m Shaquille Mburu  
+#  Hi, I’m Shaquille Mburu  
 
-💡 **Data Analyst | Python | SQL | Power BI | Tableau**  
+ **Data Engineer | Python | SQL | Apache Airflow | Spark | GCP**  
 
-I specialize in transforming raw data into actionable insights that drive smarter decisions. With hands-on experience in **SQL, Excel, Power BI, Tableau, and Python**.  
+I build reliable, scalable data platforms that transform raw data into analytics-ready datasets. My focus is on designing and automating data pipelines, managing data infrastructure, and enabling data-driven applications through modern data engineering practices.  
 
 ---
 
-## 🔧 Tech Stack & Tools  
+## Tech Stack & Tools  
 
-- **Languages & Analysis:** Python (Pandas, NumPy, Scikit-learn), SQL, Excel  
-- **Visualization:** Power BI, Tableau, Matplotlib, Seaborn  
+- **Languages & Analysis:** Python, SQL, Bash
+- **Big Data & Cloud:** Apache Airflow, Spark, Kafka, Google Cloud Platform (GCP), Docker, Kubernetes
 - **Databases:** PostgreSQL, MongoDB, Cassandra  
-- **Big Data & Cloud:** Apache Airflow, Spark, Kafka, Google Cloud Platform (GCP), Docker, Kubernetes  
-- **Version Control & Workflow:** Git, GitHub, Google Workspace, Microsoft Suite  
+- **Visualization:** Power BI, Tableau, Matplotlib, Seaborn  
+- **Version Control & Workflow:** Git, GitHub, Google Workspace, Microsoft 365  
 
 ---
 
-## 📊 Current Focus  
+## Current Focus  
 
-- Building interactive dashboards & automating reports  
-- Exploring **MLOps Engineering** and **cloud-based data pipelines**  
-- Growing expertise in **Business Intelligence & Machine Learning**  
-- Applying data insights to support **marketing analytics** and **customer behavior analysis**  
+- Strengthening expertise in **data platform engineering**, **data quality**, and **MLOps**  
+- Exploring **AI Engineering** and **cloud-native data architectures**   
 
 ---
 
-## 🌱 A Bit More About Me  
+##  A Bit More About Me  
 
-- 📍 Based in Nairobi, Kenya  
-- 🤝 Comfortable working in **remote, cross-functional teams**  
-- 📚 Passionate about **continuous learning** and solving real-world problems with data  
+- Based in Nairobi, Kenya  
+- Comfortable working in **cross-functional and remote engineering teams**  
+- Passionate about continuous learning, automation, and building reliable data systems that empower analytics and AI
 
 ---
 
-## 📫 Let’s Connect  
+## Let’s Connect  
 
-- ✨ [LinkedIn](https://www.linkedin.com/in/shaquille-mburu-16b941165/)  
+- [LinkedIn](https://www.linkedin.com/in/shaquille-mburu-16b941165/)
+- [Visit my Blog](https://dev.to/shaqmk)
 
